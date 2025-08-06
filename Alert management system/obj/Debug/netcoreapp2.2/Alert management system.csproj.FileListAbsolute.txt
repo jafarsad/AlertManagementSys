@@ -1,0 +1,11 @@
+C:\jafar project\alert management\Alert management system\bin\Debug\netcoreapp2.2\Alert management system.deps.json
+C:\jafar project\alert management\Alert management system\bin\Debug\netcoreapp2.2\Alert management system.runtimeconfig.json
+C:\jafar project\alert management\Alert management system\bin\Debug\netcoreapp2.2\Alert management system.runtimeconfig.dev.json
+C:\jafar project\alert management\Alert management system\bin\Debug\netcoreapp2.2\Alert management system.dll
+C:\jafar project\alert management\Alert management system\bin\Debug\netcoreapp2.2\Alert management system.pdb
+C:\jafar project\alert management\Alert management system\obj\Debug\netcoreapp2.2\Alert management system.csprojAssemblyReference.cache
+C:\jafar project\alert management\Alert management system\obj\Debug\netcoreapp2.2\Alert management system.csproj.CoreCompileInputs.cache
+C:\jafar project\alert management\Alert management system\obj\Debug\netcoreapp2.2\Alert management system.AssemblyInfoInputs.cache
+C:\jafar project\alert management\Alert management system\obj\Debug\netcoreapp2.2\Alert management system.AssemblyInfo.cs
+C:\jafar project\alert management\Alert management system\obj\Debug\netcoreapp2.2\Alert management system.dll
+C:\jafar project\alert management\Alert management system\obj\Debug\netcoreapp2.2\Alert management system.pdb
